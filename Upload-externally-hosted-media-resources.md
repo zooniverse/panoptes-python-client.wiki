@@ -8,3 +8,4 @@ subject = Subject()
 subject.locations.append({'image/png': 'https://example.com/image.png'})
 subject.save()
 ```
+If you get a 'Locations is invalid' error message please check the mime type is a valid and allowed mime type.
